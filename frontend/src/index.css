@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  background-color: #071019;
+  color: #e2e8f0;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Custom Utilities for Animations and Scrollbars */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Scoped dark surface & contrast normalization for legal deed form templates */
+.legal-doc-form h1,
+.legal-doc-form h2.text-blue-600 {
+  color: #34d399;
+}
+
+.legal-doc-form label {
+  color: #cbd5e1;
+}
+
+.legal-doc-form .bg-gray-50 {
+  background-color: rgba(15, 29, 44, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+}
+
+.legal-doc-form .bg-gray-50 label,
+.legal-doc-form .bg-gray-50 .text-gray-700 {
+  color: #cbd5e1;
+}
+
+.legal-doc-form input:not([type="checkbox"]):not([type="radio"]),
+.legal-doc-form select,
+.legal-doc-form textarea {
+  background-color: rgba(7, 16, 25, 0.85);
+  color: #f1f5f9;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 0.625rem;
+  padding: 0.625rem 0.875rem;
+}
+
+.legal-doc-form input:not([type="checkbox"]):not([type="radio"]):focus,
+.legal-doc-form select:focus,
+.legal-doc-form textarea:focus {
+  outline: none;
+  border-color: rgba(16, 185, 129, 0.6);
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.18);
+}
+
+.legal-doc-form input::placeholder,
+.legal-doc-form textarea::placeholder {
+  color: #64748b;
+}
+
+.legal-doc-form select option {
+  background-color: #0b1623;
+  color: #f1f5f9;
+}
+
+.legal-doc-form input[type="checkbox"],
+.legal-doc-form input[type="radio"] {
+  accent-color: #10b981;
+}
+
+.legal-doc-form .bg-blue-600 {
+  background-color: #059669;
+  border-radius: 0.75rem;
+}
+
+.legal-doc-form .bg-blue-600:hover {
+  background-color: #047857;
+}
+
+/* Preserve clean black-on-white A4 preview sheet for PDF export */
+.legal-doc-form .bg-white,
+.legal-doc-form .bg-white * {
+  color: #0f172a;
+}
+
+.legal-doc-form .bg-white .text-gray-600 {
+  color: #475569;
+}

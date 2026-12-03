@@ -1,0 +1,1328 @@
+[
+  {
+    "text": "Accused charged under Section 302 IPC for committing murder with a weapon. FIR lodged and arrested.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Police filed chargesheet under IPC 376 for rape and sexual assault on minor victim.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Section 392 IPC robbery case – accused held for robbing a shopkeeper at knifepoint at night.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Bail application under Section 437 CrPC filed before the Magistrate after arrest in theft case.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Anticipatory bail sought under Section 438 CrPC fearing arrest in dowry harassment case 498A.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "High Court quashed FIR under Section 482 CrPC for abuse of process with no prima facie evidence.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Chargesheet under Sections 420 and 467 IPC for cheating and forging property documents.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Sessions Court denied bail in murder case citing flight risk and tampering of evidence concerns.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Warrant issued by Magistrate for appearance of accused in financial fraud and embezzlement case.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Caste-based discrimination charges filed under Scheduled Castes and Tribes Prevention of Atrocities Act.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Drug trafficking case under NDPS Act – accused caught with 2 kg heroin; bail denied by Sessions Court.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Police custody remand of accused extended by seven days in a bank loan fraud investigation.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Accused convicted under Section 304 IPC for culpable homicide not amounting to murder.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Criminal revision petition filed challenging the order of conviction by Sessions Court under 397 CrPC.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Complaint under Section 138 Negotiable Instruments Act for dishonour of cheque of Rs 5 lakhs.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Domestic violence complaint under Protection of Women from Domestic Violence Act 2005 filed.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "FIR registered for kidnapping and ransom demand under IPC Sections 363 and 364A.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Accused acquitted by Trial Court for lack of independent corroborative evidence in murder trial.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Magistrate took cognizance of complaint of criminal breach of trust under Section 406 IPC.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Appeal filed in High Court against acquittal of accused in corruption case under PC Act 1988.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Accused charged under Section 420 IPC for online fraud and impersonation causing financial loss.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Extortion complaint filed under Section 383 IPC against gang demanding money from businessmen.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "First information report registered for hit-and-run accident under IPC and Motor Vehicles Act.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Trial began in Sessions Court for accused charged with grievous hurt under Section 326 IPC.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Section 498A cruelty by husband – wife filed complaint alleging physical and mental torture.",
+    "is_legal": true,
+    "category": "Criminal Law",
+    "severity": "High"
+  },
+  {
+    "text": "Writ petition filed under Article 226 before the High Court for violation of fundamental rights.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Public Interest Litigation filed before the Supreme Court under Article 32 challenging state policy.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Habeas corpus petition filed challenging illegal detention of undertrial prisoner beyond legal limit.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "RTI application filed seeking disclosure of government records with the public authority.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Writ of mandamus filed against government authority to perform a statutory duty it was neglecting.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Special Leave Petition filed under Article 136 challenging the High Court judgment on reservation.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Challenge to constitutional validity of Section 66A IT Act for violating freedom of speech under Article 19.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Petition under Article 21 seeking enforcement of the right to life and personal liberty.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Supreme Court declared right to privacy to be a fundamental right under Article 21 of Constitution.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Environmental PIL challenging coal mine clearance filed before National Green Tribunal for violations.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Suo motu cognizance taken by Supreme Court of human rights violations in overcrowded prison.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Petition for review of judicial order under Article 137 of the Constitution before Supreme Court.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Constitutional challenge to reservation in promotions under Article 16 filed before High Court.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Writ of prohibition filed against subordinate court acting without jurisdiction in criminal matter.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Voter rights petition filed challenging denial of voting rights to citizens in constituency.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Petition challenging ordinance promulgated by Governor as violative of constitutional provisions.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Appeal under Article 32 for enforcement of right to free legal aid to under-trial prisoners.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "High Court suo motu took cognizance of media report about children being denied school admission.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Petition filed for right to fair trial and speedy justice guaranteed under the Constitution.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Challenge to caste-based discrimination in government employment under constitutional equality clause.",
+    "is_legal": true,
+    "category": "Constitutional Law",
+    "severity": "High"
+  },
+  {
+    "text": "Sale deed executed for transfer of immovable property under the Registration Act 1908 before Sub-Registrar.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Tenant issued eviction notice under Rent Control Act for non-payment of rent for six months.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "High"
+  },
+  {
+    "text": "Partition suit filed under Order 20 Rule 18 CPC for division of joint family property among heirs.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Mortgage deed executed for home loan of Rs 45 lakhs, property pledged as security to the bank.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Adverse possession claimed over disputed land situated for over 12 years without interruption.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "RERA complaint filed against builder for 3-year delay in handing over possession of flat.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "High"
+  },
+  {
+    "text": "Power of attorney executed authorizing agent to sell and manage immovable properties on behalf.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Commercial lease agreement for office premises executed for 3 years with option to renew.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Residential lease agreement executed for 11 months with monthly rent and security deposit.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Land acquisition proceedings initiated by government under Land Acquisition Act for highway project.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "High"
+  },
+  {
+    "text": "Title dispute over agricultural land filed in civil court citing fraud in earlier sale deed.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "High"
+  },
+  {
+    "text": "Property mutation opposed before revenue court by legal heirs claiming fraudulent transfer.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Legal notice issued to builder for structural defects in flat under Consumer Protection Act.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Easement right dispute for right of way over a neighbouring property filed in civil court.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Society formed under the Cooperative Societies Act for management of residential apartment complex.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Agreement to sell executed for residential plot with payment schedule and possession clause.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Encumbrance certificate obtained proving property is free from mortgage and legal charges.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Illegal construction demolition notice issued by municipal corporation for violating building plan.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "High"
+  },
+  {
+    "text": "Legal notice to landlord for refusing to return security deposit after vacating rental premises.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Petition for appointment of court receiver to manage disputed property during pending litigation.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Khata transfer application filed before BBMP for updating property records after purchase.",
+    "is_legal": true,
+    "category": "Property Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Divorce petition filed on grounds of cruelty under Section 13 of the Hindu Marriage Act 1955.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "High"
+  },
+  {
+    "text": "Child custody petition filed in Family Court seeking custody of minor child after separation.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "High"
+  },
+  {
+    "text": "Maintenance application filed by wife under Section 125 CrPC seeking Rs 25000 monthly.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Mutual consent divorce petition under Section 13B Hindu Marriage Act filed by both parties.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Will executed by testator bequeathing all property to spouse and children under Succession Act.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Adoption deed executed under Hindu Adoptions and Maintenance Act 1956 for a two-year-old child.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Succession certificate applied for in probate court to claim deceased's movable assets and bank balance.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Petition for restitution of conjugal rights filed by husband after wife left matrimonial home.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Notice for judicial separation filed by wife citing husband's alleged extramarital relationship.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Guardianship petition for appointment of guardian for minor child filed before District Court.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Dispute over ancestral property inheritance between siblings after father's intestate death.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Muslim divorce petition under Dissolution of Muslim Marriages Act 1939 filed by wife before court.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "High"
+  },
+  {
+    "text": "Alimony dispute between divorcing couple – wife seeking permanent alimony of Rs 50,000 monthly.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Domestic violence application for protection order and residence order filed by wife.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "High"
+  },
+  {
+    "text": "Letter of administration applied for in High Court to administer estate of deceased without a will.",
+    "is_legal": true,
+    "category": "Family Law",
+    "severity": "Low"
+  },
+  {
+    "text": "MOA and AOA filed with the Registrar of Companies for incorporation of a private limited company.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "Low"
+  },
+  {
+    "text": "SEBI show cause notice issued to directors for alleged insider trading in company securities.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "High"
+  },
+  {
+    "text": "Winding up petition filed under Section 272 of the Companies Act 2013 for insolvent company.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "High"
+  },
+  {
+    "text": "Non-disclosure agreement executed between two companies sharing confidential business information.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Shareholders agreement executed among promoters and investors detailing equity and exit provisions.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Board resolution passed for appointment of independent directors under SEBI LODR regulations.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Annual general meeting conducted for passing audited accounts and dividend declaration resolutions.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Merger and acquisition agreement executed under Companies Act 2013 after NCLT approval.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "High"
+  },
+  {
+    "text": "NCLT petition filed under IBC 2016 for initiating corporate insolvency resolution process.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "High"
+  },
+  {
+    "text": "Fraudulent trading charges under Section 336 Companies Act filed against company directors.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "High"
+  },
+  {
+    "text": "Conversion of company from private limited to public limited under Companies Act procedures.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Reduction of share capital approved by shareholders and NCLT following Companies Act 2013 procedure.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Buy-back of company shares initiated under Section 68 of the Companies Act 2013.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Oppression and mismanagement petition filed under Section 241 Companies Act against majority shareholders.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "High"
+  },
+  {
+    "text": "Debenture trust deed executed for issue of non-convertible debentures by a listed company.",
+    "is_legal": true,
+    "category": "Corporate Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Industrial dispute filed for illegal termination of 200 workers under Industrial Disputes Act 1947.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "High"
+  },
+  {
+    "text": "POSH complaint filed with Internal Complaints Committee for workplace sexual harassment by manager.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "High"
+  },
+  {
+    "text": "Provident Fund violation notice issued by EPFO for non-remittance by employer for six months.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Minimum Wages Act violation notice issued by labour inspector for underpayment of workers.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Charge sheet issued to employee for habitual absenteeism initiating a domestic enquiry.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Reinstatement order issued by Labour Court for worker found illegally terminated without notice.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "High"
+  },
+  {
+    "text": "ESI contribution arrears demanded from employer by ESIC under the ESI Act 1948.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Contract labour dispute under Contract Labour Act 1970 for regularisation of daily wage workers.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Workplace injury claim under Employees Compensation Act 1923 filed by injured employee.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "High"
+  },
+  {
+    "text": "Strike notice issued by trade union under Industrial Disputes Act before commencing strike.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "High"
+  },
+  {
+    "text": "Gratuity dispute filed before Controlling Authority under Payment of Gratuity Act 1972.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Retrenchment compensation denied to worker – complaint filed before Assistant Labour Commissioner.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Sexual harassment enquiry conducted under POSH Act by ICC with findings submitted to management.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "High"
+  },
+  {
+    "text": "Employment contract terminated without notice period – unfair dismissal claim filed by employee.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Lockout declared by management – workers approached Labour Court challenging legality of lockout.",
+    "is_legal": true,
+    "category": "Labor Law",
+    "severity": "High"
+  },
+  {
+    "text": "Patent application filed before the Indian Patent Office for a novel pharmaceutical compound.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Medium"
+  },
+  {
+    "text": "Trademark infringement suit filed against competitor using confusingly similar brand name mark.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "High"
+  },
+  {
+    "text": "Copyright infringement case for unauthorised reproduction of literary work under Section 51 Copyright Act.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Medium"
+  },
+  {
+    "text": "Design registration applied under Designs Act 2000 for a unique appearance of industrial product.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Low"
+  },
+  {
+    "text": "Domain name dispute filed under INDRP for cybersquatting of well-known brand name in domain.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Medium"
+  },
+  {
+    "text": "Passing off action initiated against defendant using similar trade name misrepresenting business.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Medium"
+  },
+  {
+    "text": "Geographical indication tag applied for Darjeeling tea under Geographical Indications Act 1999.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Low"
+  },
+  {
+    "text": "Software patent application filed claiming novel algorithm excluded under Section 3(k) Patents Act.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Low"
+  },
+  {
+    "text": "Patent opposition filed under Section 25 of Patents Act challenging grant of pharmaceutical patent.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Medium"
+  },
+  {
+    "text": "Trade secret misappropriation suit filed against ex-employee sharing confidential formula externally.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "High"
+  },
+  {
+    "text": "Film copyright piracy injunction sought against streaming platform for unlicensed online screening.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "High"
+  },
+  {
+    "text": "Interim injunction granted against defendant for infringement of registered trademark in market.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "High"
+  },
+  {
+    "text": "Trademark renewal application filed before Trade Marks Registry before expiry of registration.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Low"
+  },
+  {
+    "text": "Suit for cancellation of registered trademark filed on grounds of prior use by plaintiff.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Medium"
+  },
+  {
+    "text": "Copyright society licence dispute between publisher and music streaming platform for royalties.",
+    "is_legal": true,
+    "category": "Intellectual Property",
+    "severity": "Medium"
+  },
+  {
+    "text": "Income tax assessment order adding unexplained cash deposits under Section 69A of Income Tax Act.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "High"
+  },
+  {
+    "text": "GST demand notice for short payment of output tax issued under Section 73 of CGST Act 2017.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "High"
+  },
+  {
+    "text": "Prosecution launched under Section 276C IPC for wilful evasion of income tax by concealing income.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "High"
+  },
+  {
+    "text": "Appeal filed before Income Tax Appellate Tribunal against disallowance of business expenditure.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Advance tax ruling sought before the Authority for Advance Rulings on cross-border service income.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Income tax search and seizure operation conducted at business premises under Section 132 IT Act.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "High"
+  },
+  {
+    "text": "Penalty imposed under Section 271(1)(c) for concealment of income in return of income filed.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "High"
+  },
+  {
+    "text": "Transfer pricing adjustment made by AO for international transactions under Section 92C IT Act.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "High"
+  },
+  {
+    "text": "GST registration cancelled by department for non-filing of returns for six consecutive months.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Tax holiday claim rejected by Income Tax Department for manufacturing units under Section 80-IC.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Tax deducted at source dispute – employer failed to deposit TDS with government treasury in time.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Customs duty evasion case filed against importer for misdeclaration of goods value at port.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "High"
+  },
+  {
+    "text": "Cryptocurrency taxation dispute before ITAT on characterisation as capital gain or business income.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Tax refund wrongly adjusted by the Income Tax Department against old outstanding demand.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Service tax demand raised on software export company under reverse charge mechanism Finance Act.",
+    "is_legal": true,
+    "category": "Tax Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Bank filed recovery suit before the Debt Recovery Tribunal under Recovery of Debts Act 1993.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "SARFAESI notice issued to borrower for possession of mortgaged property after loan default.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "Insolvency petition filed by financial creditor under Section 7 of IBC 2016 before NCLT.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "Cheque dishonour case filed under Section 138 Negotiable Instruments Act for Rs 10 lakhs.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "Medium"
+  },
+  {
+    "text": "Guarantee deed executed by surety for repayment of term loan taken by borrower from bank.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "Medium"
+  },
+  {
+    "text": "Loan restructuring agreement executed under RBI framework for businesses affected by pandemic.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "Medium"
+  },
+  {
+    "text": "NPA account declared by bank – borrower filed petition before DRT challenging classification.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "Operational creditor filed insolvency application under Section 9 IBC for recovery of dues.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "RBI directive issued to bank for violation of KYC norms and AML compliance framework.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "Personal guarantee invoked by bank after company defaulted and guarantee holder challenged in court.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "Credit card recovery suit filed for non-payment of outstanding dues amounting to Rs 3 lakhs.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "Medium"
+  },
+  {
+    "text": "Resolution plan submitted by resolution applicant before NCLT under the Insolvency and Bankruptcy Code.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "NBFC licence revoked by RBI for violation of prudential norms and excessive leverage in operations.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "Mortgagor challenged SARFAESI possession under Section 17 before DRT for procedural violations.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "Blockchain company's ICO funds classified as deposits – RBI issued notice for regulatory compliance.",
+    "is_legal": true,
+    "category": "Banking & Finance",
+    "severity": "High"
+  },
+  {
+    "text": "Consumer complaint filed before District Commission for defective goods supplied by manufacturer.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Civil recovery suit filed under Order 37 CPC on basis of promissory note for summary judgment.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Motor accident compensation claim filed before MACT seeking damages under Motor Vehicles Act.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "High"
+  },
+  {
+    "text": "Defamation suit filed in civil court for damages arising from false statements in newspaper.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Arbitration proceedings initiated under Arbitration and Conciliation Act 1996 for commercial dispute.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Injunction application filed to restrain defendant from alienating property during pending suit.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Medical negligence case filed against hospital for wrong surgery causing permanent disability.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "High"
+  },
+  {
+    "text": "Specific performance suit filed to enforce terms of an agreement to sell immovable property.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Consumer forum complaint for deficiency in service by an airline for delayed and cancelled flight.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Civil suit for breach of contract seeking damages for non-delivery of goods under Supply Agreement.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Builder sued for mental agony and deficiency in service before NCDRC for delayed possession.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "High"
+  },
+  {
+    "text": "Nuisance suit filed against neighbour for construction blocking natural light and ventilation.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Appeal filed before National Consumer Disputes Redressal Commission against State Commission order.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Medium"
+  },
+  {
+    "text": "Probate petition filed in High Court for establishing validity of will of the deceased testator.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "Low"
+  },
+  {
+    "text": "Class action suit filed by flat buyers against builder in consumer court for common defects.",
+    "is_legal": true,
+    "category": "Civil Law",
+    "severity": "High"
+  },
+  {
+    "text": "How to bake a delicious chocolate cake at home with flour, sugar, and chocolate chips.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Best smartphones to buy in 2025 under Rs 20000 with great camera and long battery life.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Premier League update: Arsenal beat Chelsea 3-1 with two stunning goals in the second half.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Top 10 tourist places to visit in Goa this summer for a perfect beach vacation experience.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Learn Python programming from scratch with free beginner-friendly online tutorials today.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Weekly grocery list: milk, eggs, bread, butter, cheese, rice, bananas, apples, and salt.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Weather forecast for Mumbai: expect heavy rain with thunderstorms throughout the afternoon.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Happy birthday wishes! May your special day be filled with love, joy, and celebration.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "This is a test document with random words just for placeholder purposes, nothing important.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Hello! How are you doing today? Hope you have a wonderful and productive day ahead.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "India vs Australia cricket match live: India scores 280 runs in 50 overs at MCG.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Amazing restaurant review: the biryani was absolutely perfect and staff were very friendly.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Netflix recommendations: top 10 must-watch thriller series releasing this month for subscribers.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Stock market today: Sensex gained 600 points as technology stocks led the market rally.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Daily fitness tip: drink 8 glasses of water, sleep 8 hours, and walk 10000 steps daily.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor incididunt.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "qwerty asdf zxcv random test 123 placeholder text no meaning whatsoever nothing here important.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Had a wonderful sunset view from the hilltop – the orange and pink skies were breathtaking.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "The new Samsung washing machine has excellent spin cycle, energy efficient, highly recommended.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Success is not final and failure is not fatal – it is the courage to continue that counts.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "New year resolutions: lose weight, travel to three new countries, read at least 12 books.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Delicious biryani recipe with basmati rice, saffron, whole spices, and tender chicken pieces.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "My morning routine: wake up at 6am, meditate for 10 minutes, exercise, then have breakfast.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Big sale: 50% off on all products this weekend only – very limited stocks, order now online.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "IPL season is here! Cheering for Mumbai Indians with family every evening over snacks.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Python vs JavaScript: which programming language should absolute beginners start learning first?",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "The new iPhone 16 Pro has the best smartphone camera ever tested by photography reviewers.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "How to grow tomatoes indoors in containers using organic compost and natural fertiliser tips.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "My cat loves sleeping on the couch all day and chasing laser pointers in the evening hours.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "The morning traffic in Bangalore was absolutely terrible and I arrived 45 minutes late today.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Daily yoga helps with flexibility, stress reduction, and achieving a calm and mindful life.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Best online courses for AI and machine learning: Coursera, Udemy, and fast.ai compared.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Ordered pizza for delivery but it arrived cold after 2 hours – very disappointing experience.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Good morning team! Today is going to be a highly productive and energetic Monday morning.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Weekend plans: morning hiking trail at Coorg hills then evening bonfire with college friends.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Electric vehicles are the future of clean transportation and will help reduce urban pollution.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "This Chetan Bhagat novel is a very light read and hugely entertaining for long train journeys.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Buying new running shoes for Mumbai Marathon – training has been going really well this month.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "The sunrise over the mountain was absolutely gorgeous – orange and golden hues everywhere.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Home renovation tips: repaint walls, change curtains, add indoor plants for better aesthetics.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Mango season is here! Raw mango pickle recipe with mustard seeds oil salt and chilli powder.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Video gaming tips for beginners: start with easy difficulty settings and practice regularly.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Birthday party decoration ideas: balloons, fairy lights, photo booth and DIY cake table setup.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Annual school science fair project ideas for students in grades 6 to 10 that are creative.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Best hill stations near Bangalore for a quick one-night weekend getaway with the family.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Coffee brewing techniques – pour over espresso cold brew French press and Moka pot compared.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Diwali decoration ideas for home: diyas rangoli flower garlands string lights and candles.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Tips for studying effectively: Pomodoro technique, active recall, spaced repetition methods.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "Healthy dinner ideas for weekdays: grilled chicken salad pasta dal chawal and vegetable soup.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  },
+  {
+    "text": "How to save money every month: budget planning, tracking expenses, and investment basics.",
+    "is_legal": false,
+    "category": "None",
+    "severity": "None"
+  }
+]
