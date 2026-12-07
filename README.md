@@ -1,47 +1,62 @@
 # LegalCare AI ⚖️💚
 
-Legalese in India hits like a boss battle you didn't study for. **LegalCare AI** breaks down heavy contracts with **InLegalBERT + Gemini**, drafts five essential Indian legal deeds in minutes, and gives you instant Act & section lookups—all in one dark emerald studio.
+[![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![Node.js](https://img.shields.io/badge/Express-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://expressjs.com/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-InLegalBERT-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![TailwindCSS](https://img.shields.io/badge/Tailwind-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+
+Legalese in India hits like a boss battle you didn't study for. **LegalCare AI** screens uploaded contracts with **InLegalBERT + Gemini**, drafts five essential Indian legal deeds in minutes, and gives you instant Act & section lookups inside one dark emerald workspace.
 
 ---
 
 ## ✨ Main Character Features
 
-- **Public Overview & Workspace (`/`, `/home`):** Clean landing page showcasing the full workflow before sign-in, plus a unified post-login dashboard with direct jumps into every tool.
-- **Document Analyser (`/document-analyser`):** Upload `.pdf`, `.docx`, or `.txt` files. **InLegalBERT** screens whether the doc has legal context + scores severity (`High` / `Medium` / `Low`) + confidence, then breaks down key obligations and next steps under Indian law.
-- **Document Drafter (`/document-drafter`):** Guided forms for 5 real-world Indian legal deeds with preview & **A4 PDF** export:
+- **Public Landing & Workspace Hub (`/`, `/home`):** Interactive live UI preview on landing, plus a clean post-login dashboard launching all tools and templates directly.
+- **Document Analyser (`/document-analyser`):** Upload `.pdf`, `.docx`, or `.txt` agreements. **InLegalBERT** screens legal domain relevance + scores severity (`High` / `Medium` / `Low`) + confidence before breaking down obligations and next steps.
+- **Document Drafter (`/document-drafter`):** Guided Indian deed forms with preview tabs & **A4 PDF** export:
   - Last Will & Testament (`/will`)
   - Mutual Divorce Agreement (`/divorce-agreement`)
-  - Residential / Commercial Lease Agreement (`/lease-agreement`)
+  - Lease Agreement (`/lease-agreement`)
   - Non-Disclosure Agreement (`/nda`)
   - Partnership Deed (`/partnership`)
-- **Legal Advisor Chat (`/chatbot`):** Interactive Indian law Q&A with persistent per-user conversation threads saved on the Express backend.
-- **Law Lookup (`/law-lookup`):** Fast statutory & procedural lookup (`BNS`, `Indian Contract Act, 1872`, `Consumer Protection Act, 2019`, `Transfer of Property Act`, `IT Act, 2000`).
+- **Legal Advisor Chat (`/chatbot`):** Interactive Indian law Q&A with persistent per-user conversation threads saved on Express.
+- **Law Lookup (`/law-lookup`):** Instant statutory search with quick chips (`BNS`, `Indian Contract Act, 1872`, `Consumer Protection Act, 2019`, `Transfer of Property Act`).
 
-## 🛠️ Stack
+## 📁 Repository Layout
 
-- **Frontend:** React 18, React Router v6, Tailwind CSS, `pdfjs-dist`, `mammoth`, `html2pdf.js` / `jsPDF`, `react-markdown`
-- **Node Backend (`:5000`):** Express, bcrypt password hashing, JSON persistence (`/backend/db`), `@google/generative-ai`
-- **ML Microservice (`:8001`):** Python FastAPI + Uvicorn + Transformers (**InLegalBERT** classifier auto-spawned by `backend/index.js`)
+```text
+LegalCare-AI/
+├── backend/
+│   ├── index.js          # Express server (:5000) & auto-spawner for InLegalBERT (:8001)
+│   ├── routes/           # Auth (bcrypt), Gemini chat proxy & ML proxy routes
+│   ├── models/           # FastAPI InLegalBERT classifier service
+│   └── .env.example
+├── frontend/
+│   ├── src/pages/        # Landing, Auth, Home, DocDrafter, DocAnalyser, Chatbot, LawLookup
+│   ├── src/components/   # Navbar & structured deed forms (Will, NDA, Lease, Divorce, Partnership)
+│   └── package.json      # Builds cleanly with CI=true (0 warnings)
+└── .gitignore
+```
 
 ## 🚀 Run It Locally
 
-1. **Start Backend + InLegalBERT ML Server:**
+1. **Start Express Backend + InLegalBERT ML Service:**
    ```bash
    cd backend
    npm install
    pip install -r models/requirements.txt
-   copy .env.example .env   # add your GEMINI_API_KEY
+   copy .env.example .env   # add GEMINI_API_KEY
    node index.js
    ```
-2. **Start React Frontend (`CI=true npm run build` passes with 0 warnings):**
+2. **Start React Frontend (`http://localhost:3000/`):**
    ```bash
    cd frontend
    npm install
    npm start
    ```
-   Head to `http://localhost:3000/` to explore the Landing Page and sign up.
 
 ## 🔒 Security Note
 
-- `.env` files (`backend/.env`, `frontend/.env`), local user DB (`backend/db/`), and `frontend/build/` are gitignored so keys never touch GitHub.
-- *Disclaimer:* Sample templates and AI analysis are for preparation and learning only—always have a practicing Indian advocate verify final binding deeds.
+- `.env` files, `backend/db/`, `frontend/build/`, `.vscode/`, and saved PyTorch model binaries stay gitignored—zero keys in git.
+- Keep `REACT_APP_GEMINI_API_KEY` out of public static builds (proxy requests via Express `/api/vertex` before deploying publicly).
+- *Disclaimer:* Sample templates and AI summaries are strictly educational/preparatory—have a practicing Indian advocate verify binding filings.
