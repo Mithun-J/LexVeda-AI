@@ -161,7 +161,7 @@ const Landing = ({ isAuthenticated }) => {
               <FaBalanceScale className="text-white text-sm" />
             </div>
             <span className="font-bold text-lg tracking-tight text-white">
-              Legal <span className="text-emerald-400">Care</span>
+              Lex<span className="text-emerald-400">Veda</span>
             </span>
           </Link>
 
@@ -445,7 +445,7 @@ const Landing = ({ isAuthenticated }) => {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6 rounded-2xl border border-emerald-500/20 bg-slate-900/70 p-8 sm:p-10">
             <div className="max-w-2xl space-y-2">
               <h2 className="text-2xl sm:text-3xl font-bold text-white">
-                Start reviewing or drafting in Legal Care.
+                Start reviewing or drafting in LexVeda AI.
               </h2>
               <p className="text-sm text-slate-400">
                 Sample formats and AI legal analysis are designed for preparation and education; confirm final filings with a qualified Indian advocate.
@@ -469,7 +469,7 @@ const Landing = ({ isAuthenticated }) => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 text-sm text-slate-400">
           <div className="flex items-center space-x-2.5">
             <FaBalanceScale className="text-emerald-400" />
-            <span className="font-semibold text-white">Legal Care</span>
+            <span className="font-semibold text-white">LexVeda AI</span>
             <span className="text-slate-600">·</span>
             <span className="text-xs text-slate-500">
               AI Legal Drafting &amp; InLegalBERT Review

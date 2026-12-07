@@ -106,7 +106,7 @@ const Auth = ({ onAuthSuccess }) => {
             className="inline-flex items-center space-x-2 text-xs font-medium text-slate-400 hover:text-emerald-400 transition-colors"
           >
             <FaArrowLeft className="text-[10px]" />
-            <span>Back to Legal Care</span>
+            <span>Back to LexVeda AI</span>
           </Link>
         </div>
 
@@ -119,7 +119,7 @@ const Auth = ({ onAuthSuccess }) => {
             <FaBalanceScale className="text-white text-lg" />
           </div>
           <h1 className="text-3xl font-extrabold text-white mb-1">
-            Legal <span className="text-emerald-400">Care</span>
+            Lex<span className="text-emerald-400">Veda</span> AI
           </h1>
           <p className="text-slate-400 text-xs tracking-widest uppercase">
             Indian Legal AI Workspace

@@ -42,7 +42,7 @@ const Navbar = ({ onLogout }) => {
               <FaBalanceScale className="text-white text-sm" />
             </div>
             <span className="text-white font-bold text-lg tracking-tight">
-              Legal <span className="text-emerald-400">Care</span>
+              Lex<span className="text-emerald-400">Veda</span>
             </span>
           </Link>
 

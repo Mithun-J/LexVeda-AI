@@ -1,11 +1,11 @@
-# LegalCare AI ⚖️💚
+# LexVeda AI ⚖️💚
 
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![Node.js](https://img.shields.io/badge/Express-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://expressjs.com/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-InLegalBERT-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![TailwindCSS](https://img.shields.io/badge/Tailwind-3.4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-Legalese in India hits like a boss battle you didn't study for. **LegalCare AI** screens uploaded contracts with **InLegalBERT + Gemini**, drafts five essential Indian legal deeds in minutes, and gives you instant Act & section lookups inside one dark emerald workspace.
+Legalese in India hits like a boss battle you didn't study for. **LexVeda AI** screens uploaded contracts with **InLegalBERT + Gemini**, drafts five essential Indian legal deeds in minutes, and gives you instant Act & section lookups inside one dark emerald workspace.
 
 ---
 
@@ -25,7 +25,7 @@ Legalese in India hits like a boss battle you didn't study for. **LegalCare AI**
 ## 📁 Repository Layout
 
 ```text
-LegalCare-AI/
+LexVeda-AI/
 ├── backend/
 │   ├── index.js          # Express server (:5000) & auto-spawner for InLegalBERT (:8001)
 │   ├── routes/           # Auth (bcrypt), Gemini chat proxy & ML proxy routes

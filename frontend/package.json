@@ -1,6 +1,7 @@
 {
-  "name": "frontend",
+  "name": "lexveda-ai-frontend",
   "version": "0.1.0",
+  "author": "Mithun J",
   "private": true,
   "dependencies": {
     "@google/generative-ai": "^0.21.0",
